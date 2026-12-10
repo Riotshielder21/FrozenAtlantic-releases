@@ -1,17 +1,26 @@
 # Frozen Atlantic
 
-The Atlantic has frozen over. Race an iceboat across the glass toward Rio de Janeiro, where thinning ice and a fleet of rivals stand between you and the finish.
+Race an iceboat across a frozen Atlantic toward Rio de Janeiro. Balance speed and control as the ice weakens,
+wildlife stalks the fleet and falling icebergs threaten the course.
 
-Frozen Atlantic is an iceboat battle-royale racing game for up to 100 boats. Sail online or race offline against bots, balancing speed and control as the ice weakens beneath you. Orcas hunt the pack, whales surface through the ice, and falling icebergs leave dangerous holes in your path.
+## 0.8.0 features
 
-## Features
+- Four classes: single-sail, Sloop, Ketch and Maxi, with distinct rigs, skins and progression.
+- Offline and multiplayer racing, six-round casual and qualifying Grand Prix, and single-boat Time Trials.
+- Class-specific Ghost Wake rivals using current shared sailing physics.
+- Validated data-only custom courses with multiplayer content agreement.
+- Banked frozen-wave corners, regional masonry and island shores, soft boat contacts and safe race recovery.
+- First-person sailing, reduced-motion controls, stable garage previews and extended music.
 
-- **Race a full fleet:** compete online or fill the grid with bots offline.
-- **Master the iceboat:** steer, trim your sail and lean your crew to carve through gusts without breaking the ice.
-- **Survive the Atlantic:** dodge wildlife, icebergs, crevasses, frozen ships and other obstacles.
-- **Explore 30 courses:** race through six regions from London to Rio, each with five difficulty levels.
-- **Keep watching:** spectate the surviving boats after a wreck or finish.
+## Downloads
 
-## Download
+[Download Frozen Atlantic 0.8.0](https://github.com/Riotshielder21/FrozenAtlantic-releases/releases/tag/v0.8.0):
+Windows installer, complete client ZIP and matching dedicated-server ZIP.
+Extract the complete ZIP before launching; keep the EXE, PCK and DLLs together.
 
-Download Windows builds from the [Releases page](https://github.com/Riotshielder21/FrozenAtlantic-releases/releases). Releases are alpha previews.
+This is a **Windows pre-release**, not a Steam store/depot publication. Protocol **31** requires matching clients
+and servers. The included development App ID **480** is not a production Steam configuration.
+
+Performance, 100-client latency, second-device LAN and human difficulty/visual reviews remain unresolved.
+Read the release notes before choosing large grids. Source and source archives remain private; this repository
+contains only public release information and binary downloads.
